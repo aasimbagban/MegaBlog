@@ -1,5 +1,7 @@
 # 🚀 MegaBlog — Full-Stack React + Appwrite Blog Platform
 
+> 🌐 **Live Demo**: [https://mega-nu.vercel.app/](https://mega-nu.vercel.app/)
+
 A modern, full-stack blogging web application built with **React 19**, **Vite**, **Redux Toolkit**, **TailwindCSS v4**, and **Appwrite** (BaaS).
 
 ---
